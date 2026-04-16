@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.log
+crash_log.txt
+error_log.txt
+chrome_user_data_port_*/
+.claude/
+app.zip
+chromedriver.zip
+cards_data.json
+config.json
+*.local.json
